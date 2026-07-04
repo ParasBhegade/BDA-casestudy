@@ -1,11 +1,11 @@
-# 🚀 Student Career Analysis using Big Data (PySpark)
+# ` Student Career Analysis using Big Data (PySpark)`
 
-## 📌 Overview
+## `Overview`
 This project analyzes the relationship between **student skills, GPA, and career goals** using data science techniques and the Hadoop ecosystem (via PySpark).
 
 ---
 
-## 🎯 Objectives
+## `Objectives`
 - Analyze how **skills affect career choices**
 - Study the impact of **GPA on career goals**
 - Evaluate the role of **internship experience**
@@ -13,12 +13,12 @@ This project analyzes the relationship between **student skills, GPA, and career
 
 ---
 
-## 📊 Dataset
+## `Dataset`
 - Source: Kaggle  
 - Dataset: *Computer Science Student Career Dataset*  
 - Records: ~8000 students  
 
-### Features:
+### `Features:`
 - Programming skills (Python, Java, etc.)
 - Soft skills (Communication, Problem Solving, etc.)
 - GPA
@@ -27,26 +27,26 @@ This project analyzes the relationship between **student skills, GPA, and career
 
 ---
 
-## ⚙️ Technologies Used
+## `Technologies Used`
 
-### 🔹 Data Analysis
+### Data Analysis
 - Python  
 - Pandas  
 - NumPy  
 
-### 🔹 Visualization
+### Visualization
 - Matplotlib  
 - Seaborn  
 
-### 🔹 Big Data
+### Big Data
 - PySpark  
 
-### 🔹 Environment
+### Environment
 - Google Colab  
 
 ---
 
-## 🔄 Workflow
+## `Workflow`
 
 1. Data Loading  
 2. Data Cleaning & Preprocessing  
@@ -57,7 +57,7 @@ This project analyzes the relationship between **student skills, GPA, and career
 
 ---
 
-## 📈 Key Analysis
+## `Key Analysis`
 - GPA vs Career Goals  
 - Skill levels vs Career  
 - Internship impact  
@@ -65,7 +65,7 @@ This project analyzes the relationship between **student skills, GPA, and career
 
 ---
 
-## ⚡ Hadoop Implementation (PySpark)
+## `Hadoop Implementation *(PySpark)`
 - Used Spark DataFrame  
 - Applied:
   - `groupBy()`
@@ -74,7 +74,7 @@ This project analyzes the relationship between **student skills, GPA, and career
 
 ---
 
-## 🧠 Conclusion
+## `Conclusion`
 
 This project analyzes the relationship between student skills, GPA, and career goals.
 
@@ -86,7 +86,7 @@ PySpark (Hadoop ecosystem) was used to perform distributed data processing, maki
 
 ---
 
-## 📚 References
+## `References`
 
 1. J. Doe and A. Smith, “Big data analytics and AI in talent acquisition,” 2023  
 2. K. T. Shahriar et al., “Career mapping analytics,” 2022  
